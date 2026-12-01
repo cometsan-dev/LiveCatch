@@ -1,15 +1,15 @@
 #ifndef AppVersion
-#define AppVersion "4.0.1"
+#define AppVersion "4.0.2"
 #endif
 
 [Setup]
 AppId={{B9A1E4D2-6C3F-4E4B-9A6B-7D55F72D0F31}
 AppName=LiveCatch
 AppVersion={#AppVersion}
-AppPublisher=TakumiSatoDev
-AppPublisherURL=https://github.com/TakumiSatoDev/LiveCatch
-AppSupportURL=https://github.com/TakumiSatoDev/LiveCatch/issues
-AppUpdatesURL=https://github.com/TakumiSatoDev/LiveCatch/releases/latest
+AppPublisher=cometsan-dev
+AppPublisherURL=https://github.com/cometsan-dev/LiveCatch
+AppSupportURL=https://github.com/cometsan-dev/LiveCatch/issues
+AppUpdatesURL=https://github.com/cometsan-dev/LiveCatch/releases/latest
 DefaultDirName={localappdata}\Programs\LiveCatch
 DefaultGroupName=LiveCatch
 DisableProgramGroupPage=yes
@@ -26,9 +26,9 @@ ChangesAssociations=no
 CloseApplications=yes
 RestartApplications=no
 VersionInfoVersion={#AppVersion}
-VersionInfoCompany=TakumiSatoDev
+VersionInfoCompany=cometsan-dev
 VersionInfoDescription=LiveCatch livestream recorder
-VersionInfoCopyright=Copyright (C) TakumiSatoDev
+VersionInfoCopyright=Copyright (C) cometsan-dev
 LicenseFile=..\LICENSE
 
 [Languages]

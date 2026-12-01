@@ -1,5 +1,11 @@
 # Changelog
 
+## v4.0.2
+
+### Changed
+
+- The GitHub account moved to `cometsan-dev`. Update checks, the in-app updater and the installer's links now use `github.com/cometsan-dev/LiveCatch`. Older versions keep updating through GitHub's redirect and pick up this version.
+
 ## v4.0.1
 
 ### Fixed

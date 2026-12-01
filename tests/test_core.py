@@ -155,10 +155,10 @@ def test_check_for_update_reads_release_package(monkeypatch):
         def read(self, _limit):
             return json.dumps({
                 "tag_name": "v3.0.3",
-                "html_url": "https://github.com/TakumiSatoDev/LiveCatch/releases/tag/v3.0.3",
+                "html_url": "https://github.com/cometsan-dev/LiveCatch/releases/tag/v3.0.3",
                 "assets": [{
                     "name": "LiveCatch-Update-3.0.3.zip",
-                    "browser_download_url": "https://github.com/TakumiSatoDev/LiveCatch/releases/download/v3.0.3/LiveCatch-Update-3.0.3.zip",
+                    "browser_download_url": "https://github.com/cometsan-dev/LiveCatch/releases/download/v3.0.3/LiveCatch-Update-3.0.3.zip",
                 }],
             }).encode()
 

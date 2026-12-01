@@ -6,7 +6,7 @@
 
 ## はじめる
 
-初めて使う方は [最新版のダウンロード](https://github.com/TakumiSatoDev/LiveCatch/releases/latest) から `LiveCatch-Setup-バージョン番号.exe` を実行してください。録画に必要なFFmpeg・ffprobe・DenoはWindows配布版に含まれます。
+初めて使う方は [最新版のダウンロード](https://github.com/cometsan-dev/LiveCatch/releases/latest) から `LiveCatch-Setup-バージョン番号.exe` を実行してください。録画に必要なFFmpeg・ffprobe・DenoはWindows配布版に含まれます。
 
 すでにインストールしている方は、アプリ右上の **「更新を確認」→「更新する」** で更新できます。監視・録画・結合が終わってから更新してください。`Update-*.zip` はアプリが使う更新パッケージです。通常は自分で解凍する必要はありません。
 

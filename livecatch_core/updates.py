@@ -10,10 +10,10 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 import zipfile
 
-REPOSITORY_URL = "https://github.com/TakumiSatoDev/LiveCatch/releases/latest"
-RELEASE_API_URL = "https://api.github.com/repos/TakumiSatoDev/LiveCatch/releases/latest"
+REPOSITORY_URL = "https://github.com/cometsan-dev/LiveCatch/releases/latest"
+RELEASE_API_URL = "https://api.github.com/repos/cometsan-dev/LiveCatch/releases/latest"
 MAIN_VERSION_URL = (
-    "https://raw.githubusercontent.com/TakumiSatoDev/LiveCatch/main/"
+    "https://raw.githubusercontent.com/cometsan-dev/LiveCatch/main/"
     "livecatch_core/__init__.py"
 )
 _VERSION_RE = re.compile(
